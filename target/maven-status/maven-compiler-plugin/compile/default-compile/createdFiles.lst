@@ -1,0 +1,6 @@
+model\Pessoa.class
+dao\AlunoDAO.class
+principal\Principal.class
+principal\Principal$1.class
+model\Aluno.class
+principal\TestePilha.class
